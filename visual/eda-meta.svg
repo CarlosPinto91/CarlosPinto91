@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Enfermedad diarreica aguda en el Meta, de 0 a 4 años. Simulación de 2026.</title>
+  <desc id="descripcion">Casos por semana y límite superior del canal endémico. Entre las semanas 23 y 26, los casos simulados pasan de 40 a 78 y superan el límite durante cuatro semanas seguidas.</desc>
+  <defs>
+    <linearGradient id="fondo" x2="1" y2="0.45">
+      <stop stop-color="#0F3041"/><stop offset="1" stop-color="#0B1D30"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFD166" stop-opacity=".21"/><stop offset="1" stop-color="#FFD166" stop-opacity=".01"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="320" rx="17" fill="url(#fondo)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#F3F8FB">
+    <path d="M38 44h27" stroke="#FFD166" stroke-width="5"/>
+    <text x="77" y="50" font-weight="700" font-size="17" letter-spacing="2" fill="#FFD166">DATOS SIMULADOS</text>
+    <text x="37" y="105" font-size="33" font-weight="700">Meta · 0 a 4 años</text>
+    <text x="35" y="185" font-size="78" font-weight="700">78</text>
+    <text x="138" y="183" font-size="32">casos</text>
+    <text x="38" y="226" font-size="22" fill="#95E7E0">Límite superior de 34,8</text>
+    <text x="38" y="279" font-size="22" fill="#CBD9E4">Semana 26 de 2026</text>
+    <path d="M358 35V285" stroke="#436174" stroke-width="1"/>
+    <path d="M435 44h41" stroke="#FFD166" stroke-width="5"/>
+    <text x="489" y="51" font-size="21">Casos</text>
+    <path d="M592 44h44" stroke="#85DCD6" stroke-width="4" stroke-dasharray="9 6"/>
+    <text x="650" y="51" font-size="21">Límite superior del canal endémico</text>
+    <path d="M435 246H1075" stroke="#385265" stroke-width="1"/>
+    <text x="417" y="252" text-anchor="end" font-size="19" fill="#C2D5DF">0</text>
+    <path d="M435 206H1075" stroke="#385265" stroke-width="1"/>
+    <text x="417" y="212" text-anchor="end" font-size="19" fill="#C2D5DF">20</text>
+    <path d="M435 166H1075" stroke="#385265" stroke-width="1"/>
+    <text x="417" y="172" text-anchor="end" font-size="19" fill="#C2D5DF">40</text>
+    <path d="M435 126H1075" stroke="#385265" stroke-width="1"/>
+    <text x="417" y="132" text-anchor="end" font-size="19" fill="#C2D5DF">60</text>
+    <path d="M435 86H1075" stroke="#385265" stroke-width="1"/>
+    <text x="417" y="92" text-anchor="end" font-size="19" fill="#C2D5DF">80</text>
+    <text x="435.0" y="279" text-anchor="middle" font-size="19" fill="#C2D5DF">1</text>
+    <text x="537.4" y="279" text-anchor="middle" font-size="19" fill="#C2D5DF">5</text>
+    <text x="639.8" y="279" text-anchor="middle" font-size="19" fill="#C2D5DF">9</text>
+    <text x="742.2" y="279" text-anchor="middle" font-size="19" fill="#C2D5DF">13</text>
+    <text x="844.6" y="279" text-anchor="middle" font-size="19" fill="#C2D5DF">17</text>
+    <text x="947.0" y="279" text-anchor="middle" font-size="19" fill="#C2D5DF">21</text>
+    <text x="1075.0" y="279" text-anchor="middle" font-size="19" fill="#C2D5DF">26</text>
+    <text x="755" y="306" font-size="17" text-anchor="middle" fill="#ADC5D2">Semana epidemiológica</text>
+    <polygon points="435,246 435.0,200.0 460.6,204.0 486.2,208.0 511.8,200.0 537.4,194.0 563.0,192.0 588.6,182.0 614.2,172.0 639.8,164.0 665.4,168.0 691.0,176.0 716.6,188.0 742.2,196.0 767.8,194.0 793.4,188.0 819.0,180.0 844.6,178.0 870.2,178.0 895.8,178.0 921.4,186.0 947.0,186.0 972.6,174.0 998.2,166.0 1023.8,136.0 1049.4,112.0 1075.0,90.0 1075,246" fill="url(#area)"/>
+    <polyline points="435.0,195.4 460.6,196.6 486.2,195.6 511.8,195.0 537.4,184.4 563.0,175.6 588.6,165.8 614.2,160.4 639.8,158.6 665.4,162.0 691.0,167.0 716.6,176.2 742.2,176.6 767.8,176.4 793.4,169.4 819.0,170.8 844.6,162.4 870.2,168.4 895.8,161.6 921.4,168.2 947.0,162.6 972.6,164.6 998.2,172.0 1023.8,168.4 1049.4,176.2 1075.0,176.4" fill="none" stroke="#85DCD6" stroke-width="3.6" stroke-linejoin="round" stroke-dasharray="8 5"/>
+    <polyline points="435.0,200.0 460.6,204.0 486.2,208.0 511.8,200.0 537.4,194.0 563.0,192.0 588.6,182.0 614.2,172.0 639.8,164.0 665.4,168.0 691.0,176.0 716.6,188.0 742.2,196.0 767.8,194.0 793.4,188.0 819.0,180.0 844.6,178.0 870.2,178.0 895.8,178.0 921.4,186.0 947.0,186.0 972.6,174.0 998.2,166.0 1023.8,136.0 1049.4,112.0 1075.0,90.0" fill="none" stroke="#FFD166" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="998.2" cy="166" r="6.5" fill="#FFD166" stroke="#0C2031" stroke-width="2.5"/>
+    <circle cx="1023.8" cy="136" r="6.5" fill="#FFD166" stroke="#0C2031" stroke-width="2.5"/>
+    <circle cx="1049.4" cy="112" r="6.5" fill="#FFD166" stroke="#0C2031" stroke-width="2.5"/>
+    <circle cx="1075.0" cy="90" r="6.5" fill="#FFD166" stroke="#0C2031" stroke-width="2.5"/>
+  </g>
+</svg>
