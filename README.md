@@ -11,7 +11,7 @@ Soy **Carlos Andrés Pinto Díaz**, médico epidemiólogo y magíster en Salud P
 ## Trayectoria profesional
 
 - **Instituto Nacional de Salud (INS)** · Analicé datos de brotes y coordiné el apoyo técnico a la vigilancia nacional de infecciones asociadas a la atención en salud.
-- **Ministerio de Salud y Protección Social** · Elaboré análisis epidemiológicos sobre eventos de interés en salud pública para orientar decisiones de política sanitaria.
+- **Ministerio de Salud y Protección Social** · Me desempeñé como consultor nacional para la implementación del Reglamento Sanitario Internacional (RSI, 2005) en Colombia. Contribuí al fortalecimiento de las capacidades básicas del país, la evaluación de riesgos, la vigilancia y notificación de eventos de potencial importancia internacional y la articulación intersectorial para la preparación y respuesta ante emergencias de salud pública.
 - **Instituto de Evaluación Tecnológica en Salud (IETS)** · Realicé revisiones sistemáticas y análisis epidemiológicos para sustentar decisiones de cobertura de tecnologías en salud.
 - **Keralty** · Me desempeñé como médico experto en inteligencia de negocios.
 - **Gran Tierra Energy** · Como consultor en epidemiología, dirigí el análisis de riesgo por COVID-19 y diseñé medidas de prevención con el equipo de salud ocupacional.
