@@ -19,14 +19,6 @@ Soy **Carlos Andrés Pinto Díaz**, médico epidemiólogo y magíster en Salud P
 
 **[Perfil en LinkedIn](https://www.linkedin.com/in/carlos-andres-pinto-diaz/)** &nbsp; · &nbsp; [Publicaciones en PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=pinto-diaz+c)
 
-## Vigilancia de enfermedad diarreica aguda en Colombia
-
-**¿Qué señal puede pasar inadvertida en el total nacional?** Para responder a esa pregunta, creé un tablero con Excel y Copilot a partir de datos simulados. En la semana 26, el total nacional está por debajo del límite superior del canal endémico. En el Meta, los casos en menores de cinco años llevan cuatro semanas consecutivas por encima del límite de ese grupo.
-
-[![Ejercicio con datos simulados en el Meta, Colombia. Entre las semanas 23 y 26, los casos en menores de cinco años suben de 40 a 78 y superan el límite del canal endémico en las cuatro semanas.](visual/eda-meta.svg)](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot)
-
-[**Explorar el proyecto**](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot) &nbsp; · &nbsp; [Descargar el Excel de práctica](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/Practica_EDA.xlsx) &nbsp; · &nbsp; [Descargar el video de 50 segundos](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/EDA_Copilot_continuo.mp4)
-
 ---
 
 <sub>Los proyectos de este perfil son personales y no representan una posición institucional.</sub>
