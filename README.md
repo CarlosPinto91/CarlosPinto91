@@ -1,10 +1,27 @@
 # Epidemiología, datos y salud pública
 
-Soy **Carlos Andrés Pinto Díaz**, médico epidemiólogo con más de diez años de experiencia en salud pública y epidemiología clínica.
-
-Como consultor internacional de la **Organización Panamericana de la Salud**, apoyo el desarrollo de una red de vigilancia activa de la seguridad de las vacunas en las Américas. Evalúo la capacidad de hospitales y laboratorios, adapto protocolos de investigación y diseño herramientas para el seguimiento de indicadores.
+Soy **Carlos Andrés Pinto Díaz**, médico epidemiólogo y magíster en Salud Pública. Llevo más de diez años trabajando en epidemiología clínica y vigilancia en salud pública.
 
 **[Perfil en LinkedIn](https://www.linkedin.com/in/carlos-andres-pinto-diaz/)** &nbsp; · &nbsp; [Publicaciones en PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=pinto-diaz+c)
+
+## Trayectoria profesional
+
+### Sector público en Colombia
+
+- **Instituto Nacional de Salud (INS)** · Analicé datos de brotes y coordiné el apoyo técnico a la vigilancia nacional de infecciones asociadas a la atención en salud.
+- **Ministerio de Salud y Protección Social** · Elaboré análisis epidemiológicos sobre eventos de interés en salud pública para orientar decisiones de política sanitaria.
+- **Instituto de Evaluación Tecnológica en Salud (IETS)** · Realicé revisiones sistemáticas y análisis epidemiológicos para sustentar decisiones de cobertura de tecnologías en salud.
+
+### Sector privado
+
+- **Keralty** · Me desempeñé como médico experto en inteligencia de negocios.
+- **Gran Tierra Energy** · Como consultor en epidemiología, dirigí el análisis de riesgo por COVID-19 y diseñé medidas de prevención con el equipo de salud ocupacional.
+
+### Cooperación internacional
+
+Actualmente soy **consultor internacional en seguridad de vacunas** en la **Organización Panamericana de la Salud (OPS)**. Apoyo la puesta en marcha de una red de vigilancia activa en las Américas. Evalúo la capacidad de hospitales y laboratorios y adapto protocolos de investigación.
+
+También he trabajado con equipos de Colombia, Ecuador y Perú para fortalecer la vigilancia de eventos posteriores a la vacunación.
 
 ## Vigilancia de enfermedad diarreica aguda en Colombia
 
@@ -14,12 +31,7 @@ Como consultor internacional de la **Organización Panamericana de la Salud**, a
 
 [**Explorar el proyecto**](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot) &nbsp; · &nbsp; [Descargar el Excel de práctica](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/Practica_EDA.xlsx) &nbsp; · &nbsp; [Descargar el video de 50 segundos](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/releases/download/v1.0.0/EDA_Copilot_continuo.mp4)
 
-## Investigación y formación
-
-Durante nueve años formé parte del grupo de investigación COMPLEXUS de la Fundación Universitaria Juan N. Corpas. Estos dos resúmenes de investigación recogen parte de mi trabajo en Colombia.
-
-- *Biomédica* (2021) · Comportamiento de la diabetes mellitus y la COVID-19 en Colombia, 2020–2021.
-- *Infectio* (2020) · Dinámica de la transmisión de COVID-19 en indígenas y afrodescendientes de Colombia.
+## Formación académica
 
 **Maestría en Salud Pública (MPH)** · Universidad del Rosario<br>
 **Especialización en Epidemiología** · Fundación Universitaria Juan N. Corpas<br>
