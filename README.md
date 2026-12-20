@@ -4,7 +4,7 @@ Soy **Carlos Andrés Pinto Díaz**, médico epidemiólogo con más de diez años
 
 Como consultor internacional de la **Organización Panamericana de la Salud**, apoyo el desarrollo de una red de vigilancia activa de la seguridad de las vacunas en las Américas. Evalúo la capacidad de hospitales y laboratorios, adapto protocolos de investigación y diseño herramientas para el seguimiento de indicadores.
 
-**[Perfil en LinkedIn](https://www.linkedin.com/in/carlos-andres-pinto-diaz/)** &nbsp; · &nbsp; [Publicaciones en LinkedIn](https://www.linkedin.com/in/carlos-andres-pinto-diaz/details/publications/)
+**[Perfil en LinkedIn](https://www.linkedin.com/in/carlos-andres-pinto-diaz/)** &nbsp; · &nbsp; [Publicaciones en PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=pinto-diaz+c)
 
 ## Vigilancia de enfermedad diarreica aguda en Colombia
 
