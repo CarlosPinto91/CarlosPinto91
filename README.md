@@ -1,6 +1,6 @@
 # Epidemiología, datos y salud pública
 
-Soy **Carlos Andrés Pinto Díaz**, médico epidemiólogo y magíster en Salud Pública. Llevo más de diez años trabajando en epidemiología clínica y vigilancia en salud pública.
+Soy **Carlos Andrés Pinto Díaz**, médico epidemiólogo y magíster en Salud Pública. Llevo más de diez años trabajando en epidemiología clínica, salud pública, generación de evidencia para la toma de decisiones y aplicación de la IA en el ámbito sanitario.
 
 ## Formación académica
 
