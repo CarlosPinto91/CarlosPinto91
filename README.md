@@ -2,12 +2,6 @@
 
 Soy **Carlos Andrés Pinto Díaz**, médico epidemiólogo y magíster en Salud Pública. Llevo más de diez años trabajando en epidemiología clínica, salud pública, generación de evidencia para la toma de decisiones y aplicación de la IA en el ámbito sanitario.
 
-## Formación académica
-
-**Maestría en Salud Pública (MPH)** · Universidad del Rosario<br>
-**Especialización en Epidemiología** · Fundación Universitaria Juan N. Corpas<br>
-**Médico y cirujano general** · Fundación Universitaria Juan N. Corpas
-
 ## Trayectoria profesional
 
 - **Instituto Nacional de Salud (INS)** · Analicé datos de brotes y coordiné el apoyo técnico a la vigilancia nacional de infecciones asociadas a la atención en salud.
