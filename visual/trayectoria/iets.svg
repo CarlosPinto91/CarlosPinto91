@@ -1,9 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
   <title>Instituto de Evaluación Tecnológica en Salud (IETS)</title>
   <rect width="32" height="32" rx="8" fill="#d7e9fd"/>
-  <g fill="none" stroke="#174876" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 8H10a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h-2"/>
-    <rect x="12" y="5.5" width="8" height="5" rx="1.6"/>
-    <path d="m12 17.7 2.8 2.8 5.7-6" stroke="#c3471b" stroke-width="2.3"/>
+  <g fill="#c53c3c">
+    <path d="m5.5 8.3 2.25-.7v2.45l-2.25.55Zm0 3.25 2.25-.5v2.2l-2.25.4Zm0 3.05 2.25-.35v2.05l-2.25.3Z"/>
+    <path d="m8.55 7.1 2.3-1.95v3.3l-2.3 1.4Zm0 3.9 2.3-1.35v2.8l-2.3.9Zm0 3.45 2.3-.75v2.1l-2.3.45Z"/>
+    <path d="m11.7 4.7 2.35-.9v2.7L11.7 7.8Zm0 4.5 2.35-1v2.45l-2.35.75ZM14.9 3.6h2.2v2.5h-2.2zm0 4.15h2.2v2.45h-2.2Z"/>
+    <path d="m17.95 3.8 2.35.9v3.1l-2.35-1.3Zm0 4.4 2.35 1v2.2l-2.35-.75Zm3.2-3.05 2.3 1.95v2.75l-2.3-1.4Zm0 4.5 2.3 1.35v2.35l-2.3-.9Zm0 4.05 2.3.75v1.8l-2.3-.45Z"/>
+    <path d="m24.25 7.6 2.25.7v2.3l-2.25-.55Zm0 3.45 2.25.5v2.1l-2.25-.4Zm0 3.2 2.25.35v2l-2.25-.3Z"/>
+    <circle cx="12.9" cy="12.45" r=".8"/>
+    <circle cx="16" cy="11.8" r=".8"/>
+    <circle cx="19.1" cy="12.45" r=".8"/>
+    <path d="M11.7 15.6v-.9a1.2 1.2 0 0 1 2.4 0v.9Zm3.1-.4V14a1.2 1.2 0 0 1 2.4 0v1.2Zm3.1.4v-.9a1.2 1.2 0 0 1 2.4 0v.9Z"/>
   </g>
+  <path fill="none" stroke="#174876" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 20v7m7-7H9.3v7H13M9.5 23.5h3.1M15.3 20h4.8m-2.4.1V27m8.3-6.65c-.85-.7-3.75-.87-3.75 1.1 0 2.37 4.15 1.23 4.15 3.75 0 2.24-2.9 2.32-4.5 1.37"/>
 </svg>

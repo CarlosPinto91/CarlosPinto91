@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
   <title>Instituto Nacional de Salud (INS)</title>
-  <rect width="32" height="32" rx="8" fill="#d4efde"/>
-  <g fill="none" stroke="#125346" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-    <path d="m13 7 4.6 2.4-4.1 7.7-4.6-2.4ZM15 5l3.1 1.6M11.2 16l-.8 1.5"/>
-    <path d="M16.8 11a7 7 0 0 1 .2 14H6.5M7 20h9m-4.5 0v5M17 25h8.5"/>
+  <rect width="32" height="32" rx="8" fill="#ffe2c8"/>
+  <g fill="#102639">
+    <path d="M10.85 4h10.3v5.2c-2.9-1.62-7.4-1.62-10.3 0ZM10.85 28v-4.15c2.9 1.57 7.4 1.57 10.3 0V28Z"/>
+    <path d="M21 16.3c-2.75-1.45-10-1.13-10-4.02C11 10.46 12.95 10 14.88 10 18.22 10 21 11.84 21 13.74Zm-10 .75c3.32 1.93 10 1.24 10 4.02 0 1.53-1.63 2.03-4.16 2.03C13.48 23.1 11 21.86 11 20.23Z"/>
   </g>
+  <circle cx="16" cy="12.9" r="1.62" fill="#fa4e47"/>
 </svg>
