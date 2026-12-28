@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="visual/portada.webp" width="100%" alt="Carlos Andrés Pinto Díaz. Un oso de anteojos examina una curva epidémica frente a los cerros de Bogotá.">
+  <img src="visual/portada.gif" width="100%" alt="Carlos Andrés Pinto Díaz. Seis aves cruzan el cielo de Bogotá sobre Monserrate. En primer plano, una lupa amplía una curva epidémica.">
 </p>
 
 <p align="center">

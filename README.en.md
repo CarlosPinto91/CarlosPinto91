@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="visual/portada.webp" width="100%" alt="Carlos Andrés Pinto Díaz. A spectacled bear examines an epidemic curve against the mountains of Bogotá.">
+  <img src="visual/portada.gif" width="100%" alt="Carlos Andrés Pinto Díaz. Six birds fly over Monserrate in Bogotá. In the foreground, a magnifying glass enlarges an epidemic curve.">
 </p>
 
 <p align="center">
