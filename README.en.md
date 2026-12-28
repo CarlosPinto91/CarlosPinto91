@@ -34,32 +34,88 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
 <summary><strong>Professional experience</strong></summary>
 <br>
 
-<table role="presentation">
-  <tr>
-    <td width="56" align="center" valign="top"><picture><img src="visual/trayectoria/ops.svg" width="28" height="28" alt=""></picture></td>
-    <td valign="top"><strong>Pan American Health Organization (PAHO)</strong> · I assess hospital and laboratory capacity and adapt research protocols. I’ve also worked with teams in Colombia, Ecuador and Peru to strengthen surveillance of adverse events following immunization.</td>
-  </tr>
-  <tr>
-    <td width="56" align="center" valign="top"><picture><img src="visual/trayectoria/ins.svg" width="28" height="28" alt=""></picture></td>
-    <td valign="top"><strong>Instituto Nacional de Salud (INS)</strong> · I analyzed outbreak data and coordinated technical support for Colombia’s national surveillance of healthcare-associated infections.</td>
-  </tr>
-  <tr>
-    <td width="56" align="center" valign="top"><picture><img src="visual/trayectoria/minsalud.svg" width="28" height="28" alt=""></picture></td>
-    <td valign="top"><strong>Ministerio de Salud y Protección Social</strong> · As a national consultant, I helped Colombia implement the International Health Regulations (2005). I helped strengthen the country’s capacity to assess risks, monitor and report events of potential international concern, and coordinate emergency preparedness and response across sectors.</td>
-  </tr>
-  <tr>
-    <td width="56" align="center" valign="top"><picture><img src="visual/trayectoria/iets.svg" width="28" height="28" alt=""></picture></td>
-    <td valign="top"><strong>Instituto de Evaluación Tecnológica en Salud (IETS)</strong> · I conducted systematic reviews and epidemiological analyses to inform coverage decisions for health technologies.</td>
-  </tr>
-  <tr>
-    <td width="56" align="center" valign="top"><picture><img src="visual/trayectoria/keralty.svg" width="28" height="28" alt=""></picture></td>
-    <td valign="top"><strong>Keralty</strong> · I worked as a physician specializing in business intelligence for clinical epidemiology.</td>
-  </tr>
-  <tr>
-    <td width="56" align="center" valign="top"><picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" alt=""></picture></td>
-    <td valign="top"><strong>Gran Tierra Energy</strong> · As an epidemiology consultant, I led the COVID-19 risk assessment and designed prevention measures with the occupational health team.</td>
-  </tr>
-</table>
+<div>
+  <picture>
+    <source media="(max-width: 345px)" srcset="visual/trayectoria/ops.svg" width="28" height="276">
+    <source media="(max-width: 368px)" srcset="visual/trayectoria/ops.svg" width="28" height="240">
+    <source media="(max-width: 383px)" srcset="visual/trayectoria/ops.svg" width="28" height="216">
+    <source media="(max-width: 416px)" srcset="visual/trayectoria/ops.svg" width="28" height="192">
+    <source media="(max-width: 462px)" srcset="visual/trayectoria/ops.svg" width="28" height="168">
+    <source media="(max-width: 526px)" srcset="visual/trayectoria/ops.svg" width="28" height="144">
+    <source media="(max-width: 605px)" srcset="visual/trayectoria/ops.svg" width="28" height="120">
+    <source media="(max-width: 747px)" srcset="visual/trayectoria/ops.svg" width="28" height="96">
+    <img src="visual/trayectoria/ops.svg" align="left" width="28" height="66" alt="">
+  </picture>
+  <ul><ul><p><strong>Pan American Health Organization (PAHO)</strong> · I assess hospital and laboratory capacity and adapt research protocols. I’ve also worked with teams in Colombia, Ecuador and Peru to strengthen surveillance of adverse events following immunization.<br clear="left"></p></ul></ul>
+</div>
+
+<div>
+  <picture>
+    <source media="(max-width: 345px)" srcset="visual/trayectoria/ins.svg" width="28" height="192">
+    <source media="(max-width: 369px)" srcset="visual/trayectoria/ins.svg" width="28" height="168">
+    <source media="(max-width: 398px)" srcset="visual/trayectoria/ins.svg" width="28" height="144">
+    <source media="(max-width: 467px)" srcset="visual/trayectoria/ins.svg" width="28" height="120">
+    <source media="(max-width: 535px)" srcset="visual/trayectoria/ins.svg" width="28" height="96">
+    <source media="(max-width: 774px)" srcset="visual/trayectoria/ins.svg" width="28" height="72">
+    <img src="visual/trayectoria/ins.svg" align="left" width="28" height="48" alt="">
+  </picture>
+  <ul><ul><p><strong>Instituto Nacional de Salud (INS)</strong> · I analyzed outbreak data and coordinated technical support for Colombia’s national surveillance of healthcare-associated infections.<br clear="left"></p></ul></ul>
+</div>
+
+<div>
+  <picture>
+    <source media="(max-width: 333px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="384">
+    <source media="(max-width: 350px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="348">
+    <source media="(max-width: 367px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="312">
+    <source media="(max-width: 381px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="288">
+    <source media="(max-width: 404px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="264">
+    <source media="(max-width: 422px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="240">
+    <source media="(max-width: 463px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="216">
+    <source media="(max-width: 497px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="192">
+    <source media="(max-width: 560px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="168">
+    <source media="(max-width: 610px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="144">
+    <source media="(max-width: 748px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="120">
+    <source media="(max-width: 976px)" srcset="visual/trayectoria/minsalud.svg" width="28" height="96">
+    <img src="visual/trayectoria/minsalud.svg" align="left" width="28" height="72" alt="">
+  </picture>
+  <ul><ul><p><strong>Ministerio de Salud y Protección Social</strong> · As a national consultant, I helped Colombia implement the International Health Regulations (2005). I helped strengthen the country’s capacity to assess risks, monitor and report events of potential international concern, and coordinate emergency preparedness and response across sectors.<br clear="left"></p></ul></ul>
+</div>
+
+<div>
+  <picture>
+    <source media="(max-width: 347px)" srcset="visual/trayectoria/iets.svg" width="28" height="192">
+    <source media="(max-width: 368px)" srcset="visual/trayectoria/iets.svg" width="28" height="168">
+    <source media="(max-width: 415px)" srcset="visual/trayectoria/iets.svg" width="28" height="144">
+    <source media="(max-width: 464px)" srcset="visual/trayectoria/iets.svg" width="28" height="120">
+    <source media="(max-width: 557px)" srcset="visual/trayectoria/iets.svg" width="28" height="96">
+    <source media="(max-width: 747px)" srcset="visual/trayectoria/iets.svg" width="28" height="72">
+    <img src="visual/trayectoria/iets.svg" align="left" width="28" height="48" alt="">
+  </picture>
+  <ul><ul><p><strong>Instituto de Evaluación Tecnológica en Salud (IETS)</strong> · I conducted systematic reviews and epidemiological analyses to inform coverage decisions for health technologies.<br clear="left"></p></ul></ul>
+</div>
+
+<div>
+  <picture>
+    <source media="(max-width: 395px)" srcset="visual/trayectoria/keralty.svg" width="28" height="96">
+    <source media="(max-width: 464px)" srcset="visual/trayectoria/keralty.svg" width="28" height="72">
+    <source media="(max-width: 812px)" srcset="visual/trayectoria/keralty.svg" width="28" height="48">
+    <img src="visual/trayectoria/keralty.svg" align="left" width="28" height="28" alt="">
+  </picture>
+  <ul><ul><p><strong>Keralty</strong> · I worked as a physician specializing in business intelligence for clinical epidemiology.<br clear="left"></p></ul></ul>
+</div>
+
+<div>
+  <picture>
+    <source media="(max-width: 330px)" srcset="visual/trayectoria/gran-tierra.svg" width="28" height="204">
+    <source media="(max-width: 350px)" srcset="visual/trayectoria/gran-tierra.svg" width="28" height="168">
+    <source media="(max-width: 383px)" srcset="visual/trayectoria/gran-tierra.svg" width="28" height="144">
+    <source media="(max-width: 461px)" srcset="visual/trayectoria/gran-tierra.svg" width="28" height="120">
+    <source media="(max-width: 523px)" srcset="visual/trayectoria/gran-tierra.svg" width="28" height="96">
+    <source media="(max-width: 681px)" srcset="visual/trayectoria/gran-tierra.svg" width="28" height="72">
+    <img src="visual/trayectoria/gran-tierra.svg" align="left" width="28" height="48" alt="">
+  </picture>
+  <ul><ul><p><strong>Gran Tierra Energy</strong> · As an epidemiology consultant, I led the COVID-19 risk assessment and designed prevention measures with the occupational health team.<br clear="left"></p></ul></ul>
+</div>
 
 </details>
 
