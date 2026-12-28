@@ -33,12 +33,12 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
 <details>
 <summary>
   <strong>Professional experience</strong> &nbsp;<kbd>
-    <picture><img src="visual/trayectoria/ops.png" width="33" height="33" align="center" alt="" title="Pan American Health Organization (PAHO)"></picture>
-    <picture><img src="visual/trayectoria/ins.png" width="33" height="33" align="center" alt="" title="Instituto Nacional de Salud (INS)"></picture>
-    <picture><img src="visual/trayectoria/minsalud.png" width="33" height="33" align="center" alt="" title="Ministerio de Salud y Protección Social"></picture>
-    <picture><img src="visual/trayectoria/iets.png" width="33" height="33" align="center" alt="" title="Instituto de Evaluación Tecnológica en Salud (IETS)"></picture>
-    <picture><img src="visual/trayectoria/keralty.png" width="33" height="33" align="center" alt="" title="Keralty"></picture>
-    <picture><img src="visual/trayectoria/gran-tierra.png" width="33" height="33" align="center" alt="" title="Gran Tierra Energy"></picture>
+    <picture><img src="visual/trayectoria/ops.svg" width="28" height="28" align="center" alt="" title="Pan American Health Organization (PAHO)"></picture>
+    <picture><img src="visual/trayectoria/ins.svg" width="28" height="28" align="center" alt="" title="Instituto Nacional de Salud (INS)"></picture>
+    <picture><img src="visual/trayectoria/minsalud.svg" width="28" height="28" align="center" alt="" title="Ministerio de Salud y Protección Social"></picture>
+    <picture><img src="visual/trayectoria/iets.svg" width="28" height="28" align="center" alt="" title="Instituto de Evaluación Tecnológica en Salud (IETS)"></picture>
+    <picture><img src="visual/trayectoria/keralty.svg" width="28" height="28" align="center" alt="" title="Keralty"></picture>
+    <picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" align="center" alt="" title="Gran Tierra Energy"></picture>
   </kbd>
 </summary>
 

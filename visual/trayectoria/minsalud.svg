@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Ministerio de Salud y Protección Social</title>
+  <rect width="32" height="32" rx="8" fill="#ffe2c8"/>
+  <g fill="none" stroke="#913810" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.5 12 16 5.5 26.5 12ZM9 14.8v5M13.7 14.8v5M18.3 14.8v5M23 14.8v5M7.5 22.5h17M5.5 25.5h21"/>
+    <circle cx="16" cy="9.2" r="1.1" fill="#913810" stroke="none"/>
+  </g>
+</svg>

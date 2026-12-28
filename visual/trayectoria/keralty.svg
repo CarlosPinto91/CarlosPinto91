@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Keralty</title>
+  <rect width="32" height="32" rx="8" fill="#d4efde"/>
+  <g fill="none" stroke="#125346" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 25.5 7.8 17.6C1 10.5 9.6 2.2 16 9.4c6.4-7.2 15 1.1 8.2 8.2Z"/>
+    <path d="M9.6 15.9h3.2l1.9-4 2.6 7.8 1.8-3.8h3.3"/>
+  </g>
+</svg>

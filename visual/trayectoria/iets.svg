@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Instituto de Evaluación Tecnológica en Salud (IETS)</title>
+  <rect width="32" height="32" rx="8" fill="#d7e9fd"/>
+  <g fill="none" stroke="#174876" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 8H10a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h-2"/>
+    <rect x="12" y="5.5" width="8" height="5" rx="1.6"/>
+    <path d="m12 17.7 2.8 2.8 5.7-6" stroke="#c3471b" stroke-width="2.3"/>
+  </g>
+</svg>
