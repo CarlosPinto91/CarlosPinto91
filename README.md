@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="visual/portada.gif?v=2" width="100%" alt="Carlos Andrés Pinto Díaz, MD, MPH. Aves y nubes cruzan el cielo de Bogotá. La basílica de Monserrate destaca frente al sol, con el cerro de Guadalupe a la derecha.">
+  <img src="visual/portada.gif?v=3" width="100%" alt="Carlos Andrés Pinto Díaz, MD, MPH. Dos cabinas del teleférico suben y bajan por Monserrate mientras seis aves y las nubes cruzan el cielo de Bogotá. A la derecha se ve el cerro de Guadalupe.">
 </p>
 
 <p align="center">
