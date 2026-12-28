@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="30" viewBox="0 0 96 30">
+  <title>Español</title>
+  <rect width="96" height="30" rx="6" fill="#ffdc9e"/>
+  <g fill="none" stroke="#102639" stroke-width="1.4">
+    <circle cx="18" cy="15" r="7.4"/>
+    <ellipse cx="18" cy="15" rx="3.2" ry="7.4"/>
+    <path d="M11 15h14"/>
+  </g>
+  <text x="33" y="20" fill="#102639" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold">Español</text>
+</svg>

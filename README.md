@@ -1,17 +1,53 @@
-# Epidemiología, datos y salud pública
+<p align="center">
+  <img src="visual/portada.webp" width="100%" alt="Carlos Andrés Pinto Díaz. Un oso de anteojos examina una curva epidémica frente a los cerros de Bogotá.">
+</p>
 
-Soy **Carlos Andrés Pinto Díaz**, médico epidemiólogo y magíster en Salud Pública. Llevo más de diez años trabajando en epidemiología clínica, salud pública, generación de evidencia para la toma de decisiones y aplicación de la IA en el ámbito sanitario.
+<p align="center">
+  <a href="https://www.linkedin.com/in/carlos-andres-pinto-diaz/"><img src="visual/linkedin.svg" height="28" alt="LinkedIn"></a>
+  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=pinto-diaz+c"><img src="visual/pubmed.svg" height="28" alt="Buscar mis publicaciones en PubMed"></a>
+  <a href="https://github.com/CarlosPinto91/CarlosPinto91/blob/main/README.en.md"><img src="visual/english.svg" height="28" alt="English version"></a>
+</p>
 
-## Trayectoria profesional
+👋 Soy **Carlos**, médico epidemiólogo y magíster en Salud Pública. Llevo más de diez años generando evidencia para orientar decisiones en salud. Aquí comparto cómo aplico la inteligencia artificial a la vigilancia epidemiológica.
 
+Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organización Panamericana de la Salud (OPS). Apoyo la puesta en marcha de una red de vigilancia activa en las Américas.
+
+## Proyectos de epidemiología
+
+[<img src="visual/insigniaas.svg" width="28" align="center" alt=""> &nbsp;**INSIGNIAAS**](https://github.com/CarlosPinto91/INSIGNIAAS) · Sigue los casos y las medidas de control de un brote hospitalario.
+
+[<img src="visual/episkills.svg" width="28" align="center" alt=""> &nbsp;**EpiSkills**](https://github.com/CarlosPinto91/EpiSkills) · Usa IA para revisar gráficos o crear un curso de bioestadística en Quarto.
+
+[<img src="visual/eda.svg" width="28" align="center" alt=""> &nbsp;**Tablero de EDA**](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot) · Explora datos simulados de diarrea aguda en Colombia con Excel y Copilot.
+
+### Herramientas de estos proyectos
+
+<p>
+  <a href="https://github.com/CarlosPinto91/EpiSkills/blob/main/ejemplos/bioestadistica/academic-course-creator/verificar.R" title="Verificar los ejercicios de bioestadística con R"><img src="visual/r.svg" height="30" alt="R"></a>
+  <a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/blob/main/scripts/verificar.py" title="Validar los datos del tablero con Python"><img src="visual/python.svg" height="30" alt="Python"></a>
+  <a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/tree/main/excel" title="Abrir los libros de práctica y solución"><img src="visual/excel.svg" height="30" alt="Excel"></a>
+  <a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot#reproduce-el-ejercicio" title="Reproducir el ejercicio en Excel con Copilot"><img src="visual/copilot.svg" height="30" alt="Microsoft Copilot"></a>
+  <a href="https://github.com/CarlosPinto91/EpiSkills/blob/main/README.md" title="Ver cómo instalar EpiSkills en Codex"><img src="visual/codex.svg" height="30" alt="OpenAI Codex"></a>
+</p>
+
+<details>
+<summary><strong>Trayectoria profesional</strong></summary>
+
+- **Organización Panamericana de la Salud (OPS)** · Evalúo la capacidad de hospitales y laboratorios y adapto protocolos de investigación. También he trabajado con equipos de Colombia, Ecuador y Perú para fortalecer la vigilancia de eventos posteriores a la vacunación.
 - **Instituto Nacional de Salud (INS)** · Analicé datos de brotes y coordiné el apoyo técnico a la vigilancia nacional de infecciones asociadas a la atención en salud.
-- **Ministerio de Salud y Protección Social** · Me desempeñé como consultor nacional para la implementación del Reglamento Sanitario Internacional (RSI, 2005) en Colombia. Contribuí al fortalecimiento de las capacidades básicas del país, la evaluación de riesgos, la vigilancia y notificación de eventos de potencial importancia internacional y la articulación intersectorial para la preparación y respuesta ante emergencias de salud pública.
+- **Ministerio de Salud y Protección Social** · Fui consultor nacional para la implementación del Reglamento Sanitario Internacional (RSI, 2005) en Colombia. Contribuí a fortalecer las capacidades del país para evaluar riesgos, vigilar y notificar eventos de posible importancia internacional y coordinar entre sectores la preparación y respuesta ante emergencias de salud pública.
 - **Instituto de Evaluación Tecnológica en Salud (IETS)** · Realicé revisiones sistemáticas y análisis epidemiológicos para sustentar decisiones de cobertura de tecnologías en salud.
-- **Keralty** · Me desempeñé como médico experto en inteligencia de negocios aplicada a la epidemiología clínica.
+- **Keralty** · Trabajé como médico experto en inteligencia de negocios aplicada a la epidemiología clínica.
 - **Gran Tierra Energy** · Como consultor en epidemiología, dirigí el análisis de riesgo por COVID-19 y diseñé medidas de prevención con el equipo de salud ocupacional.
-- **Organización Panamericana de la Salud (OPS)** · Actualmente soy consultor internacional en seguridad de vacunas. Apoyo la puesta en marcha de una red de vigilancia activa en las Américas, evalúo la capacidad de hospitales y laboratorios y adapto protocolos de investigación. También he trabajado con equipos de Colombia, Ecuador y Perú para fortalecer la vigilancia de eventos posteriores a la vacunación.
 
-**[Perfil en LinkedIn](https://www.linkedin.com/in/carlos-andres-pinto-diaz/)** &nbsp; · &nbsp; [Publicaciones en PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=pinto-diaz+c)
+</details>
+
+<details>
+<summary><strong>Actividad en GitHub · últimos 30 días</strong></summary>
+
+[![Mis contribuciones diarias en GitHub durante los últimos 30 días](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CarlosPinto91&days=30&bg_color=102639&color=FFEDCB&line=FF905D&point=FFE7AD&area=true&area_color=EB5A29&hide_border=true&hide_title=true&grid=false&radius=8&height=230)](https://github.com/CarlosPinto91?tab=repositories)
+
+</details>
 
 ---
 

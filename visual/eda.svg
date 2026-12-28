@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>EDA</title>
+  <rect width="32" height="32" rx="8" fill="#d7e9fd"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 7v17h18" stroke="#174876" stroke-width="1.9"/>
+    <path d="m10.5 19 4-6 4 3 6-8" stroke="#174876" stroke-width="2.2"/>
+  </g>
+  <circle cx="24.5" cy="8" r="2.5" fill="#c3471b"/>
+</svg>
