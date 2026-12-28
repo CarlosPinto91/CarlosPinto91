@@ -31,16 +31,7 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
 </p>
 
 <details>
-<summary>
-  <strong>Professional experience</strong> &nbsp;<kbd>
-    <picture><img src="visual/trayectoria/ops.svg" width="28" height="28" align="center" alt="" title="Pan American Health Organization (PAHO)"></picture>
-    <picture><img src="visual/trayectoria/ins.svg" width="28" height="28" align="center" alt="" title="Instituto Nacional de Salud (INS)"></picture>
-    <picture><img src="visual/trayectoria/minsalud.svg" width="28" height="28" align="center" alt="" title="Ministerio de Salud y Protección Social"></picture>
-    <picture><img src="visual/trayectoria/iets.svg" width="28" height="28" align="center" alt="" title="Instituto de Evaluación Tecnológica en Salud (IETS)"></picture>
-    <picture><img src="visual/trayectoria/keralty.svg" width="28" height="28" align="center" alt="" title="Keralty"></picture>
-    <picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" align="center" alt="" title="Gran Tierra Energy"></picture>
-  </kbd>
-</summary>
+<summary><strong>Professional experience</strong></summary>
 <br>
 
 <picture><img src="visual/trayectoria/ops.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Pan American Health Organization (PAHO)** · I assess hospital and laboratory capacity and adapt research protocols. I’ve also worked with teams in Colombia, Ecuador and Peru to strengthen surveillance of adverse events following immunization.
@@ -54,13 +45,6 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
 <picture><img src="visual/trayectoria/keralty.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Keralty** · I worked as a physician specializing in business intelligence for clinical epidemiology.
 
 <picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Gran Tierra Energy** · As an epidemiology consultant, I led the COVID-19 risk assessment and designed prevention measures with the occupational health team.
-
-</details>
-
-<details>
-<summary><strong>GitHub activity · last 30 days</strong></summary>
-
-[![My daily contributions on GitHub over the last 30 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CarlosPinto91&days=30&bg_color=102639&color=FFEDCB&line=FF905D&point=FFE7AD&area=true&area_color=EB5A29&hide_border=true&hide_title=true&grid=false&radius=8&height=230)](https://github.com/CarlosPinto91?tab=repositories)
 
 </details>
 

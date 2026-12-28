@@ -31,16 +31,7 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
 </p>
 
 <details>
-<summary>
-  <strong>Trayectoria profesional</strong> &nbsp;<kbd>
-    <picture><img src="visual/trayectoria/ops.svg" width="28" height="28" align="center" alt="" title="Organización Panamericana de la Salud (OPS)"></picture>
-    <picture><img src="visual/trayectoria/ins.svg" width="28" height="28" align="center" alt="" title="Instituto Nacional de Salud (INS)"></picture>
-    <picture><img src="visual/trayectoria/minsalud.svg" width="28" height="28" align="center" alt="" title="Ministerio de Salud y Protección Social"></picture>
-    <picture><img src="visual/trayectoria/iets.svg" width="28" height="28" align="center" alt="" title="Instituto de Evaluación Tecnológica en Salud (IETS)"></picture>
-    <picture><img src="visual/trayectoria/keralty.svg" width="28" height="28" align="center" alt="" title="Keralty"></picture>
-    <picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" align="center" alt="" title="Gran Tierra Energy"></picture>
-  </kbd>
-</summary>
+<summary><strong>Trayectoria profesional</strong></summary>
 <br>
 
 <picture><img src="visual/trayectoria/ops.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Organización Panamericana de la Salud (OPS)** · Evalúo la capacidad de hospitales y laboratorios y adapto protocolos de investigación. También he trabajado con equipos de Colombia, Ecuador y Perú para fortalecer la vigilancia de eventos posteriores a la vacunación.
@@ -54,13 +45,6 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
 <picture><img src="visual/trayectoria/keralty.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Keralty** · Trabajé como médico experto en inteligencia de negocios aplicada a la epidemiología clínica.
 
 <picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Gran Tierra Energy** · Como consultor en epidemiología, dirigí el análisis de riesgo por COVID-19 y diseñé medidas de prevención con el equipo de salud ocupacional.
-
-</details>
-
-<details>
-<summary><strong>Actividad en GitHub · últimos 30 días</strong></summary>
-
-[![Mis contribuciones diarias en GitHub durante los últimos 30 días](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CarlosPinto91&days=30&bg_color=102639&color=FFEDCB&line=FF905D&point=FFE7AD&area=true&area_color=EB5A29&hide_border=true&hide_title=true&grid=false&radius=8&height=230)](https://github.com/CarlosPinto91?tab=repositories)
 
 </details>
 
