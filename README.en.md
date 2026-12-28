@@ -31,7 +31,16 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
 </p>
 
 <details>
-<summary><strong>Professional experience</strong></summary>
+<summary>
+  <strong>Professional experience</strong> &nbsp;<kbd>
+    <picture><img src="visual/trayectoria/ops.png" width="33" height="33" align="center" alt="" title="Pan American Health Organization (PAHO)"></picture>
+    <picture><img src="visual/trayectoria/ins.png" width="33" height="33" align="center" alt="" title="Instituto Nacional de Salud (INS)"></picture>
+    <picture><img src="visual/trayectoria/minsalud.png" width="33" height="33" align="center" alt="" title="Ministerio de Salud y Protección Social"></picture>
+    <picture><img src="visual/trayectoria/iets.png" width="33" height="33" align="center" alt="" title="Instituto de Evaluación Tecnológica en Salud (IETS)"></picture>
+    <picture><img src="visual/trayectoria/keralty.png" width="33" height="33" align="center" alt="" title="Keralty"></picture>
+    <picture><img src="visual/trayectoria/gran-tierra.png" width="33" height="33" align="center" alt="" title="Gran Tierra Energy"></picture>
+  </kbd>
+</summary>
 
 - **Pan American Health Organization (PAHO)** · I assess hospital and laboratory capacity and adapt research protocols. I’ve also worked with teams in Colombia, Ecuador and Peru to strengthen surveillance of adverse events following immunization.
 - **Instituto Nacional de Salud (INS)** · I analyzed outbreak data and coordinated technical support for Colombia’s national surveillance of healthcare-associated infections.

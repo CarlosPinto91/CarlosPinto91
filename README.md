@@ -31,7 +31,16 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
 </p>
 
 <details>
-<summary><strong>Trayectoria profesional</strong></summary>
+<summary>
+  <strong>Trayectoria profesional</strong> &nbsp;<kbd>
+    <picture><img src="visual/trayectoria/ops.png" width="33" height="33" align="center" alt="" title="Organización Panamericana de la Salud (OPS)"></picture>
+    <picture><img src="visual/trayectoria/ins.png" width="33" height="33" align="center" alt="" title="Instituto Nacional de Salud (INS)"></picture>
+    <picture><img src="visual/trayectoria/minsalud.png" width="33" height="33" align="center" alt="" title="Ministerio de Salud y Protección Social"></picture>
+    <picture><img src="visual/trayectoria/iets.png" width="33" height="33" align="center" alt="" title="Instituto de Evaluación Tecnológica en Salud (IETS)"></picture>
+    <picture><img src="visual/trayectoria/keralty.png" width="33" height="33" align="center" alt="" title="Keralty"></picture>
+    <picture><img src="visual/trayectoria/gran-tierra.png" width="33" height="33" align="center" alt="" title="Gran Tierra Energy"></picture>
+  </kbd>
+</summary>
 
 - **Organización Panamericana de la Salud (OPS)** · Evalúo la capacidad de hospitales y laboratorios y adapto protocolos de investigación. También he trabajado con equipos de Colombia, Ecuador y Perú para fortalecer la vigilancia de eventos posteriores a la vacunación.
 - **Instituto Nacional de Salud (INS)** · Analicé datos de brotes y coordiné el apoyo técnico a la vigilancia nacional de infecciones asociadas a la atención en salud.
