@@ -12,7 +12,7 @@
 
 Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organización Panamericana de la Salud (OPS). Apoyo la puesta en marcha de una red de vigilancia activa en las Américas.
 
-## Proyectos de epidemiología
+## Proyectos de epidemiología, salud pública e investigación
 
 <div>
   <a href="https://github.com/CarlosPinto91/INSIGNIAAS"><picture>

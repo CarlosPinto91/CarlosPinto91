@@ -12,7 +12,7 @@
 
 I currently work as an **international vaccine safety consultant** at the Pan American Health Organization (PAHO). I help set up an active surveillance network across the Americas.
 
-## Epidemiology projects
+## Projects in epidemiology, public health, and research
 
 <div>
   <a href="https://github.com/CarlosPinto91/INSIGNIAAS" title="INvestigación y Seguimiento Inteligente para la Gestión y coNtrol de brotes de IAAS"><picture>
