@@ -14,11 +14,38 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
 
 ## Proyectos de epidemiología
 
-[<img src="visual/insigniaas.svg" width="28" align="center" alt=""> &nbsp;**INSIGNIAAS**](https://github.com/CarlosPinto91/INSIGNIAAS) · Aplicación para la **IN**vestigación y **S**eguimiento **I**nteligente para la **G**estión y co**N**trol de brotes de **IAAS** (infecciones asociadas a la atención en salud).
+<div>
+  <a href="https://github.com/CarlosPinto91/INSIGNIAAS"><picture>
+    <source media="(max-width: 332px)" srcset="visual/insigniaas.svg" width="28" height="147">
+    <source media="(max-width: 368px)" srcset="visual/insigniaas.svg" width="28" height="126">
+    <source media="(max-width: 422px)" srcset="visual/insigniaas.svg" width="28" height="105">
+    <source media="(max-width: 489px), (min-width: 768px) and (max-width: 778px)" srcset="visual/insigniaas.svg" width="28" height="84">
+    <source media="(max-width: 646px), (min-width: 779px) and (max-width: 940px)" srcset="visual/insigniaas.svg" width="28" height="63">
+    <img src="visual/insigniaas.svg" align="left" width="28" height="42" alt="Abrir INSIGNIAAS">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/INSIGNIAAS"><strong>INSIGNIAAS</strong></a> · Aplicación para la <strong>IN</strong>vestigación y <strong>S</strong>eguimiento <strong>I</strong>nteligente para la <strong>G</strong>estión y co<strong>N</strong>trol de brotes de <strong>IAAS</strong> (infecciones asociadas a la atención en salud).<br clear="left"></p></ul></ul>
+</div>
 
-[<img src="visual/episkills.svg" width="28" align="center" alt=""> &nbsp;**EpiSkills**](https://github.com/CarlosPinto91/EpiSkills) · Repositorio de *skills* de IA que he probado para epidemiología, salud pública e investigación clínica.
+<div>
+  <a href="https://github.com/CarlosPinto91/EpiSkills"><picture>
+    <source media="(max-width: 332px)" srcset="visual/episkills.svg" width="28" height="105">
+    <source media="(max-width: 367px)" srcset="visual/episkills.svg" width="28" height="84">
+    <source media="(max-width: 497px), (min-width: 768px) and (max-width: 788px)" srcset="visual/episkills.svg" width="28" height="63">
+    <source media="(max-width: 767px), (min-width: 789px) and (max-width: 1190px)" srcset="visual/episkills.svg" width="28" height="42">
+    <img src="visual/episkills.svg" align="left" width="28" height="28" alt="Abrir EpiSkills">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/EpiSkills"><strong>EpiSkills</strong></a> · Repositorio de <em>skills</em> de IA que he probado para epidemiología, salud pública e investigación clínica.<br clear="left"></p></ul></ul>
+</div>
 
-[<img src="visual/eda.svg" width="28" align="center" alt=""> &nbsp;**Tablero de EDA**](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot) · Te enseño a crear un *dashboard* en Excel con Copilot usando datos simulados de enfermedad diarreica aguda en Colombia.
+<div>
+  <a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot"><picture>
+    <source media="(max-width: 382px)" srcset="visual/eda.svg" width="28" height="105">
+    <source media="(max-width: 444px)" srcset="visual/eda.svg" width="28" height="84">
+    <source media="(max-width: 563px), (min-width: 768px) and (max-width: 849px)" srcset="visual/eda.svg" width="28" height="63">
+    <img src="visual/eda.svg" align="left" width="28" height="42" alt="Abrir Tablero de EDA">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot"><strong>Tablero de EDA</strong></a> · Te enseño a crear un <em>dashboard</em> en Excel con Copilot usando datos simulados de enfermedad diarreica aguda en Colombia.<br clear="left"></p></ul></ul>
+</div>
 
 ### Herramientas de estos proyectos
 

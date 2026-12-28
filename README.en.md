@@ -14,11 +14,41 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
 
 ## Epidemiology projects
 
-[<img src="visual/insigniaas.svg" width="28" align="center" alt=""> &nbsp;**INSIGNIAAS**](https://github.com/CarlosPinto91/INSIGNIAAS "INvestigación y Seguimiento Inteligente para la Gestión y coNtrol de brotes de IAAS") · The Spanish acronym stands for intelligent investigation and monitoring to manage and control outbreaks of healthcare-associated infections.
+<div>
+  <a href="https://github.com/CarlosPinto91/INSIGNIAAS" title="INvestigación y Seguimiento Inteligente para la Gestión y coNtrol de brotes de IAAS"><picture>
+    <source media="(max-width: 332px)" srcset="visual/insigniaas.svg" width="28" height="192">
+    <source media="(max-width: 351px)" srcset="visual/insigniaas.svg" width="28" height="168">
+    <source media="(max-width: 383px)" srcset="visual/insigniaas.svg" width="28" height="144">
+    <source media="(max-width: 445px)" srcset="visual/insigniaas.svg" width="28" height="120">
+    <source media="(max-width: 535px)" srcset="visual/insigniaas.svg" width="28" height="96">
+    <source media="(max-width: 707px)" srcset="visual/insigniaas.svg" width="28" height="72">
+    <img src="visual/insigniaas.svg" align="left" width="28" height="48" alt="Open INSIGNIAAS">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/INSIGNIAAS" title="INvestigación y Seguimiento Inteligente para la Gestión y coNtrol de brotes de IAAS"><strong>INSIGNIAAS</strong></a> · The Spanish acronym stands for intelligent investigation and monitoring to manage and control outbreaks of healthcare-associated infections.<br clear="left"></p></ul></ul>
+</div>
 
-[<img src="visual/episkills.svg" width="28" align="center" alt=""> &nbsp;**EpiSkills**](https://github.com/CarlosPinto91/EpiSkills) · A repository of AI skills I’ve tested for epidemiology, public health, and clinical research.
+<div>
+  <a href="https://github.com/CarlosPinto91/EpiSkills"><picture>
+    <source media="(max-width: 351px)" srcset="visual/episkills.svg" width="28" height="120">
+    <source media="(max-width: 396px)" srcset="visual/episkills.svg" width="28" height="96">
+    <source media="(max-width: 498px)" srcset="visual/episkills.svg" width="28" height="72">
+    <source media="(max-width: 868px)" srcset="visual/episkills.svg" width="28" height="48">
+    <img src="visual/episkills.svg" align="left" width="28" height="28" alt="Open EpiSkills">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/EpiSkills"><strong>EpiSkills</strong></a> · A repository of AI skills I’ve tested for epidemiology, public health, and clinical research.<br clear="left"></p></ul></ul>
+</div>
 
-[<img src="visual/eda.svg" width="28" align="center" alt=""> &nbsp;**Acute diarrhea in Colombia**](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot) · I show you how to build a dashboard in Excel with Copilot using simulated case data.
+<div>
+  <a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot"><picture>
+    <source media="(max-width: 332px)" srcset="visual/eda.svg" width="28" height="144">
+    <source media="(max-width: 366px)" srcset="visual/eda.svg" width="28" height="120">
+    <source media="(max-width: 421px)" srcset="visual/eda.svg" width="28" height="96">
+    <source media="(max-width: 564px)" srcset="visual/eda.svg" width="28" height="72">
+    <source media="(max-width: 967px)" srcset="visual/eda.svg" width="28" height="48">
+    <img src="visual/eda.svg" align="left" width="28" height="28" alt="Open Acute diarrhea in Colombia">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot"><strong>Acute diarrhea in Colombia</strong></a> · I show you how to build a dashboard in Excel with Copilot using simulated case data.<br clear="left"></p></ul></ul>
+</div>
 
 ### Tools behind these projects
 
