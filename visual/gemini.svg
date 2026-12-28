@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="91" height="30" viewBox="0 0 91 30">
+  <title>Gemini</title>
+  <rect width="91" height="30" rx="6" fill="#163149"/>
+  <defs>
+    <path id="star" d="M17.5 4.5q.5-1.5 1 0Q20 12.5 28.5 14.5q1.5.5 0 1Q20 17.5 18.5 25.5q-.5 1.5-1 0Q16 17.5 7.5 15.5q-1.5-.5 0-1Q16 12.5 17.5 4.5Z"/>
+    <linearGradient id="green" x1="15%" y1="70%" x2="50%" y2="50%">
+      <stop stop-color="#30d47a"/><stop offset="1" stop-color="#30d47a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="red" x1="36%" y1="22%" x2="50%" y2="48%">
+      <stop stop-color="#ff625d"/><stop offset="1" stop-color="#ff625d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="yellow" x1="12%" y1="50%" x2="39%" y2="44%">
+      <stop stop-color="#ffcf43"/><stop offset="1" stop-color="#ffcf43" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <use xlink:href="#star" fill="#509dff"/>
+  <use xlink:href="#star" fill="url(#green)"/>
+  <use xlink:href="#star" fill="url(#red)"/>
+  <use xlink:href="#star" fill="url(#yellow)"/>
+  <text x="34" y="20" fill="white" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold">Gemini</text>
+</svg>

@@ -8,7 +8,7 @@
   <a href="https://github.com/CarlosPinto91"><img src="visual/espanol.svg" height="28" alt="Versión en español"></a>
 </p>
 
-👋 I’m **Carlos**, a physician and epidemiologist with a master’s degree in public health. For more than a decade, I’ve analyzed data to guide health decisions. Here I share how I use AI in public health surveillance.
+👋 I’m **Carlos**, a physician and epidemiologist with a master’s degree in public health. For more than a decade, I’ve analyzed data to guide health decisions. Here I share how I apply AI to epidemiology, public health, and research.
 
 I currently work as an **international vaccine safety consultant** at the Pan American Health Organization (PAHO). I help set up an active surveillance network across the Americas.
 
@@ -58,6 +58,8 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
   <a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/tree/main/excel" title="Open the practice and solution workbooks"><img src="visual/excel.svg" height="30" alt="Excel"></a>
   <a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot#reproduce-el-ejercicio" title="Follow the Excel exercise with Copilot"><img src="visual/copilot.svg" height="30" alt="Microsoft Copilot"></a>
   <a href="https://github.com/CarlosPinto91/EpiSkills/blob/main/README.md" title="See how to install EpiSkills in Codex"><img src="visual/codex.svg" height="30" alt="OpenAI Codex"></a>
+  <a href="https://claude.com/product/claude-code" title="Explore Claude Code"><img src="visual/claude-code.svg" height="30" alt="Claude Code"></a>
+  <a href="https://gemini.google.com/" title="Open Gemini"><img src="visual/gemini.svg" height="30" alt="Gemini"></a>
 </p>
 
 <details>

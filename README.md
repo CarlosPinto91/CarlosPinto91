@@ -8,7 +8,7 @@
   <a href="https://github.com/CarlosPinto91/CarlosPinto91/blob/main/README.en.md"><img src="visual/english.svg" height="28" alt="English version"></a>
 </p>
 
-👋 Soy **Carlos**, médico epidemiólogo y magíster en Salud Pública. Llevo más de diez años generando evidencia para orientar decisiones en salud. Aquí comparto cómo aplico la inteligencia artificial a la vigilancia epidemiológica.
+👋 Soy **Carlos**, médico epidemiólogo y magíster en Salud Pública. Llevo más de diez años generando evidencia para orientar decisiones en salud. Aquí comparto cómo aplico la inteligencia artificial a la epidemiología, la salud pública y la investigación.
 
 Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organización Panamericana de la Salud (OPS). Apoyo la puesta en marcha de una red de vigilancia activa en las Américas.
 
@@ -55,6 +55,8 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
   <a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot/tree/main/excel" title="Abrir los libros de práctica y solución"><img src="visual/excel.svg" height="30" alt="Excel"></a>
   <a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot#reproduce-el-ejercicio" title="Reproducir el ejercicio en Excel con Copilot"><img src="visual/copilot.svg" height="30" alt="Microsoft Copilot"></a>
   <a href="https://github.com/CarlosPinto91/EpiSkills/blob/main/README.md" title="Ver cómo instalar EpiSkills en Codex"><img src="visual/codex.svg" height="30" alt="OpenAI Codex"></a>
+  <a href="https://claude.com/product/claude-code" title="Conocer Claude Code"><img src="visual/claude-code.svg" height="30" alt="Claude Code"></a>
+  <a href="https://gemini.google.com/" title="Abrir Gemini"><img src="visual/gemini.svg" height="30" alt="Gemini"></a>
 </p>
 
 <details>
