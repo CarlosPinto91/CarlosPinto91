@@ -47,7 +47,7 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
   <ul><ul><p><a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot"><strong>Tablero de EDA</strong></a> · Te enseño a crear un <em>dashboard</em> en Excel con Copilot usando datos simulados de enfermedad diarreica aguda en Colombia.<br clear="left"></p></ul></ul>
 </div>
 
-### Herramientas de estos proyectos
+### Herramientas
 
 <p>
   <a href="https://github.com/CarlosPinto91/EpiSkills/blob/main/ejemplos/bioestadistica/academic-course-creator/verificar.R" title="Verificar los ejercicios de bioestadística con R"><img src="visual/r.svg" height="30" alt="R"></a>

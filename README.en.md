@@ -50,7 +50,7 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
   <ul><ul><p><a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot"><strong>Acute diarrhea in Colombia</strong></a> · I show you how to build a dashboard in Excel with Copilot using simulated case data.<br clear="left"></p></ul></ul>
 </div>
 
-### Tools behind these projects
+### Tools
 
 <p>
   <a href="https://github.com/CarlosPinto91/EpiSkills/blob/main/ejemplos/bioestadistica/academic-course-creator/verificar.R" title="Check the biostatistics exercises with R"><img src="visual/r.svg" height="30" alt="R"></a>
