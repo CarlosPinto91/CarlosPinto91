@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="visual/portada.gif" width="100%" alt="Carlos Andrés Pinto Díaz. Six birds fly over Monserrate in Bogotá. In the foreground, a magnifying glass enlarges an epidemic curve.">
+  <img src="visual/portada.gif?v=2" width="100%" alt="Carlos Andrés Pinto Díaz, MD, MPH. Birds and clouds drift across the Bogotá sky. The basilica on Monserrate stands against the sun, with Guadalupe Hill to the right.">
 </p>
 
 <p align="center">

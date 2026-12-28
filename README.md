@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="visual/portada.gif" width="100%" alt="Carlos Andrés Pinto Díaz. Seis aves cruzan el cielo de Bogotá sobre Monserrate. En primer plano, una lupa amplía una curva epidémica.">
+  <img src="visual/portada.gif?v=2" width="100%" alt="Carlos Andrés Pinto Díaz, MD, MPH. Aves y nubes cruzan el cielo de Bogotá. La basílica de Monserrate destaca frente al sol, con el cerro de Guadalupe a la derecha.">
 </p>
 
 <p align="center">
