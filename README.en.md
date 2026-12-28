@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/carlos-andres-pinto-diaz/"><img src="visual/linkedin.svg" height="28" alt="LinkedIn"></a>
-  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=pinto-diaz+c"><img src="visual/pubmed.svg" height="28" alt="Find my publications on PubMed"></a>
+  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=pinto-diaz+c" title="Find my publications on PubMed"><img src="visual/pubmed.en.svg" height="28" alt="Publications"></a>
   <a href="https://github.com/CarlosPinto91"><img src="visual/espanol.svg" height="28" alt="Versión en español"></a>
 </p>
 
@@ -14,11 +14,11 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
 
 ## Epidemiology projects
 
-[<img src="visual/insigniaas.svg" width="28" align="center" alt=""> &nbsp;**INSIGNIAAS**](https://github.com/CarlosPinto91/INSIGNIAAS) · Track cases and control measures during a hospital outbreak.
+[<img src="visual/insigniaas.svg" width="28" align="center" alt=""> &nbsp;**INSIGNIAAS**](https://github.com/CarlosPinto91/INSIGNIAAS "INvestigación y Seguimiento Inteligente para la Gestión y coNtrol de brotes de IAAS") · The Spanish acronym stands for intelligent investigation and monitoring to manage and control outbreaks of healthcare-associated infections.
 
-[<img src="visual/episkills.svg" width="28" align="center" alt=""> &nbsp;**EpiSkills**](https://github.com/CarlosPinto91/EpiSkills) · Use AI to review charts or build a biostatistics course in Quarto.
+[<img src="visual/episkills.svg" width="28" align="center" alt=""> &nbsp;**EpiSkills**](https://github.com/CarlosPinto91/EpiSkills) · A repository of AI skills I’ve tested for epidemiology, public health, and clinical research.
 
-[<img src="visual/eda.svg" width="28" align="center" alt=""> &nbsp;**Acute diarrhea in Colombia**](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot) · Build an Excel dashboard with Copilot and simulated data.
+[<img src="visual/eda.svg" width="28" align="center" alt=""> &nbsp;**Acute diarrhea in Colombia**](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot) · I show you how to build a dashboard in Excel with Copilot using simulated case data.
 
 ### Tools behind these projects
 

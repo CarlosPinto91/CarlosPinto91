@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/carlos-andres-pinto-diaz/"><img src="visual/linkedin.svg" height="28" alt="LinkedIn"></a>
-  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=pinto-diaz+c"><img src="visual/pubmed.svg" height="28" alt="Buscar mis publicaciones en PubMed"></a>
+  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=pinto-diaz+c" title="Buscar mis publicaciones en PubMed"><img src="visual/pubmed.svg" height="28" alt="Publicaciones"></a>
   <a href="https://github.com/CarlosPinto91/CarlosPinto91/blob/main/README.en.md"><img src="visual/english.svg" height="28" alt="English version"></a>
 </p>
 
@@ -14,11 +14,11 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
 
 ## Proyectos de epidemiología
 
-[<img src="visual/insigniaas.svg" width="28" align="center" alt=""> &nbsp;**INSIGNIAAS**](https://github.com/CarlosPinto91/INSIGNIAAS) · Sigue los casos y las medidas de control de un brote hospitalario.
+[<img src="visual/insigniaas.svg" width="28" align="center" alt=""> &nbsp;**INSIGNIAAS**](https://github.com/CarlosPinto91/INSIGNIAAS) · **IN**vestigación y **S**eguimiento **I**nteligente para la **G**estión y co**N**trol de brotes de **IAAS** (infecciones asociadas a la atención en salud).
 
-[<img src="visual/episkills.svg" width="28" align="center" alt=""> &nbsp;**EpiSkills**](https://github.com/CarlosPinto91/EpiSkills) · Usa IA para revisar gráficos o crear un curso de bioestadística en Quarto.
+[<img src="visual/episkills.svg" width="28" align="center" alt=""> &nbsp;**EpiSkills**](https://github.com/CarlosPinto91/EpiSkills) · Repositorio de *skills* de IA que he probado para epidemiología, salud pública e investigación clínica.
 
-[<img src="visual/eda.svg" width="28" align="center" alt=""> &nbsp;**Tablero de EDA**](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot) · Explora datos simulados de diarrea aguda en Colombia con Excel y Copilot.
+[<img src="visual/eda.svg" width="28" align="center" alt=""> &nbsp;**Tablero de EDA**](https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot) · Te enseño a crear un *dashboard* en Excel con Copilot usando datos simulados de enfermedad diarreica aguda en Colombia.
 
 ### Herramientas de estos proyectos
 
