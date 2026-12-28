@@ -14,7 +14,7 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
 
 ## Proyectos de epidemiología
 
-[<img src="visual/insigniaas.svg" width="28" align="center" alt=""> &nbsp;**INSIGNIAAS**](https://github.com/CarlosPinto91/INSIGNIAAS) · **IN**vestigación y **S**eguimiento **I**nteligente para la **G**estión y co**N**trol de brotes de **IAAS** (infecciones asociadas a la atención en salud).
+[<img src="visual/insigniaas.svg" width="28" align="center" alt=""> &nbsp;**INSIGNIAAS**](https://github.com/CarlosPinto91/INSIGNIAAS) · Aplicación para la **IN**vestigación y **S**eguimiento **I**nteligente para la **G**estión y co**N**trol de brotes de **IAAS** (infecciones asociadas a la atención en salud).
 
 [<img src="visual/episkills.svg" width="28" align="center" alt=""> &nbsp;**EpiSkills**](https://github.com/CarlosPinto91/EpiSkills) · Repositorio de *skills* de IA que he probado para epidemiología, salud pública e investigación clínica.
 
