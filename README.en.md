@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="visual/portada.gif?v=3" width="100%" alt="Carlos Andrés Pinto Díaz, MD, MPH. Two cable cars travel up and down Monserrate as six birds and clouds cross the Bogotá sky. Guadalupe Hill is visible on the right.">
+  <img src="visual/portada.gif?v=4" width="100%" alt="Carlos Andrés Pinto Díaz, MD, MPH. Six birds fly across the Bogotá sky as clouds drift slowly by. The sun frames the basilica on Monserrate, with Guadalupe Hill to the right.">
 </p>
 
 <p align="center">
