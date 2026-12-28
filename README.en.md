@@ -41,13 +41,19 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
     <picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" align="center" alt="" title="Gran Tierra Energy"></picture>
   </kbd>
 </summary>
+<br>
 
-- **Pan American Health Organization (PAHO)** · I assess hospital and laboratory capacity and adapt research protocols. I’ve also worked with teams in Colombia, Ecuador and Peru to strengthen surveillance of adverse events following immunization.
-- **Instituto Nacional de Salud (INS)** · I analyzed outbreak data and coordinated technical support for Colombia’s national surveillance of healthcare-associated infections.
-- **Ministerio de Salud y Protección Social** · As a national consultant, I helped Colombia implement the International Health Regulations (2005). I helped strengthen the country’s capacity to assess risks, monitor and report events of potential international concern, and coordinate emergency preparedness and response across sectors.
-- **Instituto de Evaluación Tecnológica en Salud (IETS)** · I conducted systematic reviews and epidemiological analyses to inform coverage decisions for health technologies.
-- **Keralty** · I worked as a physician specializing in business intelligence for clinical epidemiology.
-- **Gran Tierra Energy** · As an epidemiology consultant, I led the COVID-19 risk assessment and designed prevention measures with the occupational health team.
+<picture><img src="visual/trayectoria/ops.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Pan American Health Organization (PAHO)** · I assess hospital and laboratory capacity and adapt research protocols. I’ve also worked with teams in Colombia, Ecuador and Peru to strengthen surveillance of adverse events following immunization.
+
+<picture><img src="visual/trayectoria/ins.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Instituto Nacional de Salud (INS)** · I analyzed outbreak data and coordinated technical support for Colombia’s national surveillance of healthcare-associated infections.
+
+<picture><img src="visual/trayectoria/minsalud.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Ministerio de Salud y Protección Social** · As a national consultant, I helped Colombia implement the International Health Regulations (2005). I helped strengthen the country’s capacity to assess risks, monitor and report events of potential international concern, and coordinate emergency preparedness and response across sectors.
+
+<picture><img src="visual/trayectoria/iets.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Instituto de Evaluación Tecnológica en Salud (IETS)** · I conducted systematic reviews and epidemiological analyses to inform coverage decisions for health technologies.
+
+<picture><img src="visual/trayectoria/keralty.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Keralty** · I worked as a physician specializing in business intelligence for clinical epidemiology.
+
+<picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Gran Tierra Energy** · As an epidemiology consultant, I led the COVID-19 risk assessment and designed prevention measures with the occupational health team.
 
 </details>
 

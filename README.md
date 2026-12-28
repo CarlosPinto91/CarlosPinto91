@@ -41,13 +41,19 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
     <picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" align="center" alt="" title="Gran Tierra Energy"></picture>
   </kbd>
 </summary>
+<br>
 
-- **Organización Panamericana de la Salud (OPS)** · Evalúo la capacidad de hospitales y laboratorios y adapto protocolos de investigación. También he trabajado con equipos de Colombia, Ecuador y Perú para fortalecer la vigilancia de eventos posteriores a la vacunación.
-- **Instituto Nacional de Salud (INS)** · Analicé datos de brotes y coordiné el apoyo técnico a la vigilancia nacional de infecciones asociadas a la atención en salud.
-- **Ministerio de Salud y Protección Social** · Fui consultor nacional para la implementación del Reglamento Sanitario Internacional (RSI, 2005) en Colombia. Contribuí a fortalecer las capacidades del país para evaluar riesgos, vigilar y notificar eventos de posible importancia internacional y coordinar entre sectores la preparación y respuesta ante emergencias de salud pública.
-- **Instituto de Evaluación Tecnológica en Salud (IETS)** · Realicé revisiones sistemáticas y análisis epidemiológicos para sustentar decisiones de cobertura de tecnologías en salud.
-- **Keralty** · Trabajé como médico experto en inteligencia de negocios aplicada a la epidemiología clínica.
-- **Gran Tierra Energy** · Como consultor en epidemiología, dirigí el análisis de riesgo por COVID-19 y diseñé medidas de prevención con el equipo de salud ocupacional.
+<picture><img src="visual/trayectoria/ops.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Organización Panamericana de la Salud (OPS)** · Evalúo la capacidad de hospitales y laboratorios y adapto protocolos de investigación. También he trabajado con equipos de Colombia, Ecuador y Perú para fortalecer la vigilancia de eventos posteriores a la vacunación.
+
+<picture><img src="visual/trayectoria/ins.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Instituto Nacional de Salud (INS)** · Analicé datos de brotes y coordiné el apoyo técnico a la vigilancia nacional de infecciones asociadas a la atención en salud.
+
+<picture><img src="visual/trayectoria/minsalud.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Ministerio de Salud y Protección Social** · Fui consultor nacional para la implementación del Reglamento Sanitario Internacional (RSI, 2005) en Colombia. Contribuí a fortalecer las capacidades del país para evaluar riesgos, vigilar y notificar eventos de posible importancia internacional y coordinar entre sectores la preparación y respuesta ante emergencias de salud pública.
+
+<picture><img src="visual/trayectoria/iets.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Instituto de Evaluación Tecnológica en Salud (IETS)** · Realicé revisiones sistemáticas y análisis epidemiológicos para sustentar decisiones de cobertura de tecnologías en salud.
+
+<picture><img src="visual/trayectoria/keralty.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Keralty** · Trabajé como médico experto en inteligencia de negocios aplicada a la epidemiología clínica.
+
+<picture><img src="visual/trayectoria/gran-tierra.svg" width="28" height="28" align="center" alt=""></picture> &nbsp;**Gran Tierra Energy** · Como consultor en epidemiología, dirigí el análisis de riesgo por COVID-19 y diseñé medidas de prevención con el equipo de salud ocupacional.
 
 </details>
 
