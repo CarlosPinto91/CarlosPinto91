@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>SGB · Brighton</title>
+  <rect width="32" height="32" rx="8" fill="#e9e2ff"/>
+  <g fill="none" stroke="#503980" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 8H9.5A1.5 1.5 0 0 0 8 9.5v15A1.5 1.5 0 0 0 9.5 26h13a1.5 1.5 0 0 0 1.5-1.5v-15A1.5 1.5 0 0 0 22.5 8H20"/>
+    <rect x="12" y="5.5" width="8" height="5" rx="1.5"/>
+    <path d="m11.8 17.8 2.9 2.9 5.8-6" stroke-width="2.4"/>
+  </g>
+</svg>

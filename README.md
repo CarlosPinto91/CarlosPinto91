@@ -47,6 +47,16 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
   <ul><ul><p><a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot"><strong>Tablero de EDA</strong></a> · Te enseño a crear un <em>dashboard</em> en Excel con Copilot usando datos simulados de enfermedad diarreica aguda en Colombia.<br clear="left"></p></ul></ul>
 </div>
 
+<div>
+  <a href="https://github.com/CarlosPinto91/gbs-brighton-verificador"><picture>
+    <source media="(max-width: 382px)" srcset="visual/sgb.svg" width="28" height="105">
+    <source media="(max-width: 444px)" srcset="visual/sgb.svg" width="28" height="84">
+    <source media="(max-width: 563px), (min-width: 768px) and (max-width: 849px)" srcset="visual/sgb.svg" width="28" height="63">
+    <img src="visual/sgb.svg" align="left" width="28" height="42" alt="Abrir el verificador de SGB">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/gbs-brighton-verificador"><strong>Verificador de SGB</strong></a> · Aplica los criterios de Brighton a casos de síndrome de Guillain-Barré con datos que ingresas a mano o extraes con IA.<br clear="left"></p></ul></ul>
+</div>
+
 ### Herramientas
 
 <p>

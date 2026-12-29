@@ -50,6 +50,18 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
   <ul><ul><p><a href="https://github.com/CarlosPinto91/tablero-eda-colombia-excel-copilot"><strong>Acute diarrhea in Colombia</strong></a> · I show you how to build a dashboard in Excel with Copilot using simulated case data.<br clear="left"></p></ul></ul>
 </div>
 
+<div>
+  <a href="https://github.com/CarlosPinto91/gbs-brighton-verificador"><picture>
+    <source media="(max-width: 332px)" srcset="visual/sgb.svg" width="28" height="144">
+    <source media="(max-width: 366px)" srcset="visual/sgb.svg" width="28" height="120">
+    <source media="(max-width: 421px)" srcset="visual/sgb.svg" width="28" height="96">
+    <source media="(max-width: 564px)" srcset="visual/sgb.svg" width="28" height="72">
+    <source media="(max-width: 967px)" srcset="visual/sgb.svg" width="28" height="48">
+    <img src="visual/sgb.svg" align="left" width="28" height="28" alt="Open the GBS Verifier">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/gbs-brighton-verificador"><strong>GBS Verifier</strong></a> · Apply the Brighton criteria to Guillain-Barré syndrome cases. Enter data manually or extract them with AI.<br clear="left"></p></ul></ul>
+</div>
+
 ### Tools
 
 <p>
