@@ -67,6 +67,7 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
   <a href="https://github.com/CarlosPinto91/EpiSkills/blob/main/README.md" title="Ver cómo instalar EpiSkills en Codex"><img src="visual/codex.svg" height="30" alt="OpenAI Codex"></a>
   <a href="https://claude.com/product/claude-code" title="Conocer Claude Code"><img src="visual/claude-code.svg" height="30" alt="Claude Code"></a>
   <a href="https://gemini.google.com/" title="Abrir Gemini"><img src="visual/gemini.svg" height="30" alt="Gemini"></a>
+  <a href="https://z.ai/" title="Abrir Z.ai"><img src="visual/zai.svg" height="30" alt="Z.ai"></a>
 </p>
 
 <details>
