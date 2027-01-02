@@ -15,6 +15,17 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
 ## Proyectos de epidemiología, salud pública e investigación
 
 <div>
+  <a href="https://github.com/CarlosPinto91/EpiSkills"><picture>
+    <source media="(max-width: 332px)" srcset="visual/episkills.svg" width="28" height="105">
+    <source media="(max-width: 367px)" srcset="visual/episkills.svg" width="28" height="84">
+    <source media="(max-width: 497px), (min-width: 768px) and (max-width: 788px)" srcset="visual/episkills.svg" width="28" height="63">
+    <source media="(max-width: 767px), (min-width: 789px) and (max-width: 1190px)" srcset="visual/episkills.svg" width="28" height="42">
+    <img src="visual/episkills.svg" align="left" width="28" height="28" alt="Abrir EpiSkills">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/EpiSkills"><strong>EpiSkills</strong></a> · Repositorio de <em>skills</em> de IA que he probado para epidemiología, salud pública e investigación clínica.<br clear="left"></p></ul></ul>
+</div>
+
+<div>
   <a href="https://github.com/CarlosPinto91/INSIGNIAAS"><picture>
     <source media="(max-width: 332px)" srcset="visual/insigniaas.svg" width="28" height="147">
     <source media="(max-width: 368px)" srcset="visual/insigniaas.svg" width="28" height="126">
@@ -24,17 +35,6 @@ Hoy trabajo como **consultor internacional en seguridad de vacunas** en la Organ
     <img src="visual/insigniaas.svg" align="left" width="28" height="42" alt="Abrir INSIGNIAAS">
   </picture></a>
   <ul><ul><p><a href="https://github.com/CarlosPinto91/INSIGNIAAS"><strong>INSIGNIAAS</strong></a> · Aplicación para la <strong>IN</strong>vestigación y <strong>S</strong>eguimiento <strong>I</strong>nteligente para la <strong>G</strong>estión y co<strong>N</strong>trol de brotes de <strong>IAAS</strong> (infecciones asociadas a la atención en salud).<br clear="left"></p></ul></ul>
-</div>
-
-<div>
-  <a href="https://github.com/CarlosPinto91/EpiSkills"><picture>
-    <source media="(max-width: 332px)" srcset="visual/episkills.svg" width="28" height="105">
-    <source media="(max-width: 367px)" srcset="visual/episkills.svg" width="28" height="84">
-    <source media="(max-width: 497px), (min-width: 768px) and (max-width: 788px)" srcset="visual/episkills.svg" width="28" height="63">
-    <source media="(max-width: 767px), (min-width: 789px) and (max-width: 1190px)" srcset="visual/episkills.svg" width="28" height="42">
-    <img src="visual/episkills.svg" align="left" width="28" height="28" alt="Abrir EpiSkills">
-  </picture></a>
-  <ul><ul><p><a href="https://github.com/CarlosPinto91/EpiSkills"><strong>EpiSkills</strong></a> · Repositorio de <em>skills</em> de IA que he probado para epidemiología, salud pública e investigación clínica.<br clear="left"></p></ul></ul>
 </div>
 
 <div>

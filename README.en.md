@@ -15,6 +15,17 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
 ## Projects in epidemiology, public health, and research
 
 <div>
+  <a href="https://github.com/CarlosPinto91/EpiSkills"><picture>
+    <source media="(max-width: 351px)" srcset="visual/episkills.svg" width="28" height="120">
+    <source media="(max-width: 396px)" srcset="visual/episkills.svg" width="28" height="96">
+    <source media="(max-width: 498px)" srcset="visual/episkills.svg" width="28" height="72">
+    <source media="(max-width: 868px)" srcset="visual/episkills.svg" width="28" height="48">
+    <img src="visual/episkills.svg" align="left" width="28" height="28" alt="Open EpiSkills">
+  </picture></a>
+  <ul><ul><p><a href="https://github.com/CarlosPinto91/EpiSkills"><strong>EpiSkills</strong></a> · A repository of AI skills I’ve tested for epidemiology, public health, and clinical research.<br clear="left"></p></ul></ul>
+</div>
+
+<div>
   <a href="https://github.com/CarlosPinto91/INSIGNIAAS" title="INvestigación y Seguimiento Inteligente para la Gestión y coNtrol de brotes de IAAS"><picture>
     <source media="(max-width: 332px)" srcset="visual/insigniaas.svg" width="28" height="192">
     <source media="(max-width: 351px)" srcset="visual/insigniaas.svg" width="28" height="168">
@@ -25,17 +36,6 @@ I currently work as an **international vaccine safety consultant** at the Pan Am
     <img src="visual/insigniaas.svg" align="left" width="28" height="48" alt="Open INSIGNIAAS">
   </picture></a>
   <ul><ul><p><a href="https://github.com/CarlosPinto91/INSIGNIAAS" title="INvestigación y Seguimiento Inteligente para la Gestión y coNtrol de brotes de IAAS"><strong>INSIGNIAAS</strong></a> · The Spanish acronym stands for intelligent investigation and monitoring to manage and control outbreaks of healthcare-associated infections.<br clear="left"></p></ul></ul>
-</div>
-
-<div>
-  <a href="https://github.com/CarlosPinto91/EpiSkills"><picture>
-    <source media="(max-width: 351px)" srcset="visual/episkills.svg" width="28" height="120">
-    <source media="(max-width: 396px)" srcset="visual/episkills.svg" width="28" height="96">
-    <source media="(max-width: 498px)" srcset="visual/episkills.svg" width="28" height="72">
-    <source media="(max-width: 868px)" srcset="visual/episkills.svg" width="28" height="48">
-    <img src="visual/episkills.svg" align="left" width="28" height="28" alt="Open EpiSkills">
-  </picture></a>
-  <ul><ul><p><a href="https://github.com/CarlosPinto91/EpiSkills"><strong>EpiSkills</strong></a> · A repository of AI skills I’ve tested for epidemiology, public health, and clinical research.<br clear="left"></p></ul></ul>
 </div>
 
 <div>
